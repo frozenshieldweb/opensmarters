@@ -20,7 +20,7 @@ tracing = "0.1"
 
 [target.'cfg(windows)'.dependencies]
 # Safe WinRT projection: `UISettings.AnimationsEnabled` (reduced motion follows Windows).
-windows = { version = "0.62", default-features = false, features = ["UI_ViewManagement"] }
+windows = { version = "0.101", default-features = false, features = ["UI_ViewManagement"] }
 
 [lints]
 workspace = true
